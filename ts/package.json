@@ -1,0 +1,17 @@
+{
+  "name": "oni-network-cli",
+  "version": "0.1.0",
+  "description": "CLI for Oni Network on-chain flow intelligence",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "dev": "ts-node cli.ts"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^20.0.0"
+  }
+}
