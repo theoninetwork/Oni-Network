@@ -11,6 +11,8 @@
 **Smart money tracking. Whale signal. Network health.**
 Real signal from the network layer — not price noise.
 
+**$ONINE** — `ojZnH8RF2FfehC9FgSyxWm2Y2oatHFpmcSZJZznpump`
+
 </div>
 
 ---
